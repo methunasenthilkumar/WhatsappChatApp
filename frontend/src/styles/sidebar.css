@@ -1,0 +1,146 @@
+.sidebar {
+  width: 30%;
+  min-width: 280px;
+  max-width: 420px;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+  background-color: #111b21;
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background-color: #202c33;
+  min-height: 59px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sidebar-title {
+  font-weight: 500;
+  font-size: 16px;
+  color: #e9edef;
+  letter-spacing: 0.3px;
+}
+
+.sidebar-logout-btn {
+  border: none;
+  background: none;
+  color: #8696a0;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.sidebar-logout-btn:hover {
+  color: #e9edef;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.sidebar-list {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.sidebar-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 10px 16px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  text-align: left;
+  transition: background-color 0.15s;
+  position: relative;
+}
+
+.sidebar-item:hover {
+  background-color: #202c33;
+}
+
+.sidebar-item.active {
+  background-color: #2a3942;
+}
+
+.sidebar-item.active::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background-color: #00a884;
+}
+
+.sidebar-item-avatar {
+  width: 49px;
+  height: 49px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #005c4b 0%, #008069 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #e9edef;
+  font-weight: 500;
+  margin-right: 13px;
+  font-size: 17px;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.sidebar-item-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-item-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sidebar-item-name {
+  font-size: 17px;
+  font-weight: 400;
+  color: #e9edef;
+  margin-bottom: 2px;
+}
+
+.sidebar-item-sub {
+  color: #8696a0;
+  font-size: 14px;
+  margin-top: 1px;
+}
+
+.sidebar-empty {
+  padding: 24px 16px;
+  color: #8696a0;
+  font-size: 14px;
+  text-align: center;
+}
+
+.online-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #8696a0;
+  font-size: 12px;
+}
+
+.online-indicator::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #25d366;
+  display: inline-block;
+}
+
+
